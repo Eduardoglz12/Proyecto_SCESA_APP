@@ -20,7 +20,6 @@ import androidx.compose.ui.unit.sp
 import mx.edu.cetis24.scesa.R
 import mx.edu.cetis24.scesa.ui.theme.AzulPrimario
 import mx.edu.cetis24.scesa.ui.theme.Blanco
-import mx.edu.cetis24.scesa.ui.theme.GrisTexto
 
 @Composable
 fun ScesaTopBar(
@@ -50,15 +49,21 @@ fun ScesaTopBar(
         }
 
         // Logo
-        Image(
-            painter = painterResource(id = R.drawable.logo_cetis24),
-            contentDescription = "Logo CETIS 24",
+        Box(
             modifier = Modifier
                 .size(40.dp)
                 .clip(CircleShape)
-                .background(Blanco),
-            contentScale = ContentScale.Fit
-        )
+                .background(Blanco)
+        ) {
+            Image(
+                painter = painterResource(id = R.drawable.logo_cetis24),
+                contentDescription = "Logo CETIS 24",
+                modifier = Modifier
+                    .size(40.dp)
+                    .padding(2.dp),
+                contentScale = ContentScale.Fit
+            )
+        }
 
         Spacer(modifier = Modifier.width(12.dp))
 

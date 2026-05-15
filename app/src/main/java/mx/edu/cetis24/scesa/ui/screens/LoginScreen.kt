@@ -47,17 +47,17 @@ fun LoginScreen(onLoginSuccess: () -> Unit) {
             // Logo
             Box(
                 modifier = Modifier
-                    .size(100.dp)
+                    .size(110.dp)
                     .clip(CircleShape)
-                    .background(AzulPrimario),
+                    .background(Blanco),
                 contentAlignment = Alignment.Center
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.logo_cetis24),
                     contentDescription = "Logo CETIS 24",
                     modifier = Modifier
-                        .size(80.dp)
-                        .clip(CircleShape),
+                        .size(100.dp)
+                        .padding(6.dp),
                     contentScale = ContentScale.Fit
                 )
             }
